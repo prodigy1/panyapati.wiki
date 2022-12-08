@@ -14,3 +14,8 @@ The Work-In-Progress architecture can be found in [this](https://miro.com/app/bo
 
 
 Panyapati is Sanskrit and means something in the lines of "someone with a lot of wares".
+
+
+### Trading Bot
+
+!(https://prodigy-cdn-g4597h.s3.eu-central-1.amazonaws.com/panyapati/RP1BJWCn44JtVOfIzha02nGD5nZbSu36RWQBO9jsEnAtfnqO3OjiB5bLxvNbGpDMwvzN8WvM59ScIfNLKaYLis5tLeufBpY9tb8Gp5fkAOhkm0tdq_ouFHNxBKn4mudz_jalU7AFzGg6_JLVYv478tUR5uxorQKPL9P-PKNLCTjhP9D6j6XntlquzfpTG3J0_mCvOhv3bpla-RJ5B-yIFf3.png)
