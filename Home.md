@@ -25,6 +25,18 @@ The plan is to support and integrate a multitude of possible chart data sources.
 
 Using modern charting software like the libraries of TradingView (to be decided) or TVJS, any data ingested from a multitude of different sources can be displayed in a central place.
 
+### Analysis of Chart Data
+
+An easy to use plugin architecture allows to rapidly implement new chart analysis rules.
+
+### Reaction to Price Changes
+
+As part of the distributed plugin architecture, it is possible to react to price changes and perform certain actions. Price changes are quickly available within the system.
+
+### Automated trading
+
+A possible feature of the reaction to price changes is automated trading software. The system allows to quickly develop trading software working in a near realtime manner.
+
 ## Technical Feature Description
 
 ### Trading Bot
