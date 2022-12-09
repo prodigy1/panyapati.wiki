@@ -15,6 +15,17 @@ The Work-In-Progress architecture can be found in [this](https://miro.com/app/bo
 
 Panyapati is Sanskrit and means something in the lines of "someone with a lot of wares".
 
+## Planned Features
+
+### Ingestion of Symbol Chart Data
+
+The plan is to support and integrate a multitude of possible chart data sources. A plugin architecture will support the addition of further data sources to integrate with Panyapati.
+
+### Display of Symbol Chart Data
+
+Using modern charting software like the libraries of TradingView (to be decided) or TVJS, any data ingested from a multitude of different sources can be displayed in a central place.
+
+## Technical Feature Description
 
 ### Trading Bot
 
