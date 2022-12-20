@@ -4,6 +4,8 @@ Panyapati is a cloud based enterprise grade trading suite. Features will be:
 
 - Ingestion and Display of Symbol Chart Data (OHLCV)
 - Analysis of Chart Data
+- Notifications
+- Fundamental Analysis
 - Reaction to price changes
 - Automated trading
 - Predefined bot templates
